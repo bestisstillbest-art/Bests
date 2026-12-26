@@ -1,0 +1,6 @@
+{
+  "name": "Orbit Spin — Smart Wheel Studio",
+  "description": "A luxury, bilingual (Arabic/English) smart spin wheel studio with intelligent bulk paste, multi-wheel management, image wheel mode, elimination challenges, and live customization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
